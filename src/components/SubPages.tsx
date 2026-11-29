@@ -26,7 +26,7 @@ export function SubPages({
   const [slotFilter, setSlotFilter] = useState<'all' | ExpeditionCategory>('all');
 
   return (
-    <div className="pt-28 lg:pt-36 pb-16 min-h-[75vh] bg-surface-container-low px-5 md:px-8">
+    <div className="pt-24 sm:pt-28 lg:pt-36 pb-16 min-h-[75vh] bg-surface-container-low px-5 md:px-8">
       <div className="max-w-7xl mx-auto flex flex-col gap-8">
         {/* Breadcrumb Bar */}
         <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-slate-200">

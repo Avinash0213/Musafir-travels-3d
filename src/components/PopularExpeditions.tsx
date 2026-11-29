@@ -29,7 +29,7 @@ export function PopularExpeditions({ onSelectExpedition }: PopularExpeditionsPro
           </div>
 
           <a
-            className="inline-flex items-center gap-2 text-[14px] text-primary hover:text-sky-700 font-bold transition-colors whitespace-nowrap shrink-0"
+            className="inline-flex items-center gap-2 text-[14px] text-primary hover:text-sky-700 font-bold transition-colors shrink-0"
             href="tel:+917895401724"
           >
             <span>Need custom group dispatch? Call +91 78954 01724</span>
@@ -38,7 +38,7 @@ export function PopularExpeditions({ onSelectExpedition }: PopularExpeditionsPro
         </div>
 
         {/* 4 High-Converting Expedition Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
           {POPULAR_EXPEDITIONS.map((item: PopularExpedition) => (
             <article
               key={item.id}
@@ -89,7 +89,7 @@ export function PopularExpeditions({ onSelectExpedition }: PopularExpeditionsPro
                       </span>
                     </div>
                     <span
-                      className={`text-[11px] border px-2 py-1 rounded font-bold whitespace-nowrap ${item.highlightTagClass}`}
+                      className={`text-[11px] border px-2 py-1 rounded font-bold ${item.highlightTagClass}`}
                     >
                       {item.highlightTag}
                     </span>

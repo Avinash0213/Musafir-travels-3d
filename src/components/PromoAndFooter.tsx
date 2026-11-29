@@ -39,7 +39,7 @@ export function PromoAndFooter({
     <>
       {/* Bottom High-Conversion Banner */}
       <section className="w-full py-16 px-5 md:px-8 bg-surface-container-low">
-        <div className="max-w-6xl mx-auto rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-sky-950 p-8 md:p-14 shadow-2xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8">
+        <div className="max-w-6xl mx-auto rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-sky-950 p-5 sm:p-8 lg:p-14 shadow-2xl relative overflow-hidden flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="absolute -left-20 -bottom-20 w-80 h-80 rounded-full bg-orange-500/20 blur-3xl pointer-events-none" />
           <div className="absolute right-0 top-0 w-80 h-80 rounded-full bg-sky-500/25 blur-3xl pointer-events-none" />
 
@@ -73,18 +73,18 @@ export function PromoAndFooter({
             </div>
           </div>
 
-          <div className="flex flex-col gap-3 relative z-10 w-full md:w-auto shrink-0">
+          <div className="flex flex-col gap-3 relative z-10 w-full lg:w-auto shrink-0">
             <button
               type="button"
               onClick={onRedeemPromo}
-              className="px-8 py-4 rounded-xl bg-secondary hover:bg-orange-600 text-white text-[14px] font-bold flex items-center justify-center gap-2 shadow-xl shadow-orange-500/30 transition-all hover:scale-[1.02] cursor-pointer whitespace-nowrap"
+              className="px-8 py-4 rounded-xl bg-secondary hover:bg-orange-600 text-white text-[14px] font-bold flex items-center justify-center gap-2 shadow-xl shadow-orange-500/30 transition-all hover:scale-[1.02] cursor-pointer"
             >
               <AppIcon name="bolt" size={20} />
               <span>Redeem Code &amp; Lock Slot</span>
             </button>
 
             <a
-              className="px-8 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white text-[14px] font-bold flex items-center justify-center gap-2 transition-colors text-center whitespace-nowrap"
+              className="px-8 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white text-[14px] font-bold flex items-center justify-center gap-2 transition-colors text-center"
               href="tel:+917895401724"
             >
               <AppIcon name="phone_in_talk" size={19} className="text-sky-400" />
@@ -95,7 +95,7 @@ export function PromoAndFooter({
       </section>
 
       {/* Sticky Bottom Conversion Strip (Mobile) */}
-      <div className="fixed bottom-0 left-0 w-full z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-4 py-2.5 md:hidden shadow-[0_-8px_20px_rgba(15,23,42,0.12)]">
+      <div className="fixed bottom-0 left-0 w-full z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 px-3 pt-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] md:hidden shadow-[0_-8px_20px_rgba(15,23,42,0.12)]">
         <div className="flex items-center justify-between gap-3">
           <div className="flex flex-col">
             <span className="text-[10px] text-slate-500 uppercase leading-none font-bold">
@@ -127,7 +127,7 @@ export function PromoAndFooter({
       </div>
 
       {/* Footer */}
-      <footer className="w-full bg-slate-900 text-slate-400 pt-16 pb-24 md:pb-12 border-t border-slate-800">
+      <footer className="w-full bg-slate-900 text-slate-400 pt-16 pb-[calc(6rem+env(safe-area-inset-bottom))] md:pb-12 border-t border-slate-800">
         <div className="w-full max-w-7xl mx-auto px-5 md:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12">
             <div className="lg:col-span-2 flex flex-col gap-4">
@@ -338,7 +338,7 @@ export function PromoAndFooter({
           onClick={() => setActivePolicy(null)}
         >
           <div
-            className="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 flex flex-col gap-4"
+            className="bg-white rounded-2xl max-w-md w-full max-h-full overflow-y-auto p-4 sm:p-6 shadow-2xl border border-slate-200 flex flex-col gap-4"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-3">

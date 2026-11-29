@@ -1,6 +1,5 @@
 import { IMAGES } from '../data/musafirData';
 import { AppIcon } from './AppIcon';
-import { HimalayanScene } from './HimalayanScene';
 
 interface HeroSectionProps {
   onOpenBooking: () => void;
@@ -9,10 +8,7 @@ interface HeroSectionProps {
 
 export function HeroSection({ onOpenBooking, onJumpToSlots }: HeroSectionProps) {
   return (
-    <section className="relative w-full overflow-hidden bg-gradient-to-b from-sky-50 via-white to-surface-container-low pt-28 lg:pt-36 pb-16 border-b border-outline-variant/40">
-      {/* Interactive 3D Himalayan Expedition Scene */}
-      <HimalayanScene />
-
+    <section className="relative w-full overflow-hidden bg-gradient-to-b from-sky-50 via-white to-surface-container-low pt-24 sm:pt-28 lg:pt-36 pb-12 sm:pb-16 border-b border-outline-variant/40">
       {/* Atmospheric Ambient Backdrops */}
       <div className="absolute inset-0 pointer-events-none opacity-60 z-0">
         <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-sky-200/40 blur-3xl" />
@@ -33,7 +29,7 @@ export function HeroSection({ onOpenBooking, onJumpToSlots }: HeroSectionProps) 
       <div className="relative z-10 w-full max-w-7xl mx-auto px-5 md:px-8 flex flex-col gap-10">
         {/* Live Scarcity & Basecamp Strip */}
         <div className="flex flex-wrap items-center gap-2.5">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg bg-white/95 shadow-sm border border-slate-200">
+          <div className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 px-3 sm:px-4 py-1.5 rounded-lg bg-white/95 shadow-sm border border-slate-200">
             <AppIcon name="local_fire_department" size={15} className="text-secondary" />
             <span className="text-[11px] text-secondary font-bold tracking-wider uppercase">
               84 Travelers Booked Today
@@ -57,7 +53,7 @@ export function HeroSection({ onOpenBooking, onJumpToSlots }: HeroSectionProps) 
         {/* Main Persuasion Typography Block + Live Basecamp Metric Card */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
           <div className="lg:col-span-8 flex flex-col gap-4">
-            <h1 className="font-display text-[40px] leading-[1.05] md:text-[68px] md:leading-[1.03] text-slate-900 font-extrabold tracking-tight uppercase text-balance">
+            <h1 className="font-display text-[clamp(2rem,10vw,2.5rem)] leading-[1.05] md:text-[68px] md:leading-[1.03] text-slate-900 font-extrabold tracking-tight uppercase text-balance">
               Musafir bano. <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-600 via-cyan-500 to-orange-500">
                 Kahaniyan le jao.
@@ -73,18 +69,18 @@ export function HeroSection({ onOpenBooking, onJumpToSlots }: HeroSectionProps) 
             </p>
 
             {/* Dual High-Urgency Action Triggers */}
-            <div className="flex flex-wrap items-center gap-4 pt-1">
+            <div className="flex flex-col items-stretch gap-3 pt-1 sm:flex-row sm:flex-wrap sm:items-center">
               <button
                 type="button"
                 onClick={onOpenBooking}
-                className="px-8 py-4 rounded-xl bg-secondary hover:bg-orange-600 text-white text-[14px] font-bold flex items-center gap-2 shadow-[0_10px_25px_rgba(249,115,22,0.35)] transition-all hover:-translate-y-0.5 active:scale-95 cursor-pointer whitespace-nowrap"
+                className="px-4 sm:px-8 py-4 rounded-xl bg-secondary hover:bg-orange-600 text-white text-[14px] font-bold flex items-center justify-center gap-2 text-center shadow-[0_10px_25px_rgba(249,115,22,0.35)] transition-all hover:-translate-y-0.5 active:scale-95 cursor-pointer"
               >
                 <AppIcon name="bolt" size={19} />
                 <span>Lock Your Adventure (Free Cancellation)</span>
               </button>
 
               <a
-                className="px-6 py-4 rounded-xl bg-white hover:bg-slate-50 text-slate-900 border border-slate-200 text-[14px] font-bold flex items-center gap-2 shadow-sm transition-all whitespace-nowrap"
+                className="px-6 py-4 rounded-xl bg-white hover:bg-slate-50 text-slate-900 border border-slate-200 text-[14px] font-bold flex items-center justify-center gap-2 text-center shadow-sm transition-all"
                 href="tel:+917895401724"
               >
                 <AppIcon name="support_agent" size={19} className="text-primary" />
@@ -124,7 +120,7 @@ export function HeroSection({ onOpenBooking, onJumpToSlots }: HeroSectionProps) 
 
         {/* Trust Marquee Metric Bar */}
         <div className="w-full bg-white/95 rounded-2xl p-4 shadow-md border border-slate-200/80">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center md:text-left divide-y md:divide-y-0 md:divide-x divide-slate-100">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 text-center md:text-left md:divide-x divide-slate-100">
             <div className="flex flex-col gap-0.5 md:px-4 py-1">
               <div className="flex items-center justify-center md:justify-start gap-1.5 text-secondary font-numeric text-[20px] font-black">
                 <AppIcon name="star" size={19} filled className="text-secondary" />

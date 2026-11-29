@@ -26,7 +26,7 @@ export function TrustAndJourney() {
             {/* Negative Column */}
             <div className="rounded-2xl bg-rose-50/50 border border-rose-200 p-6 flex flex-col justify-between gap-6 shadow-sm">
               <div className="flex flex-col gap-5">
-                <div className="flex items-center justify-between pb-3 border-b border-rose-200 gap-2">
+                <div className="flex flex-wrap items-center justify-between pb-3 border-b border-rose-200 gap-2">
                   <div className="flex items-center gap-2 text-rose-700">
                     <AppIcon name="cancel" size={22} />
                     <span className="font-display text-[20px] font-bold">
@@ -80,7 +80,7 @@ export function TrustAndJourney() {
               <div className="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-sky-200/50 blur-2xl pointer-events-none" />
 
               <div className="flex flex-col gap-5 relative z-10">
-                <div className="flex items-center justify-between pb-3 border-b border-sky-200 gap-2">
+                <div className="flex flex-wrap items-center justify-between pb-3 border-b border-sky-200 gap-2">
                   <div className="flex items-center gap-2 text-sky-800">
                     <AppIcon name="verified" size={22} className="text-sky-600" />
                     <span className="font-display text-[20px] font-bold">

@@ -65,8 +65,8 @@ export function ExpeditionEngine({
         </div>
 
         {/* Configurator Controls */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 pt-2">
-          <div className="flex flex-col gap-1 bg-slate-50 border border-slate-200 p-3 rounded-xl">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
+          <div className="flex min-w-0 flex-col gap-1 bg-slate-50 border border-slate-200 p-3 rounded-xl">
             <label
               htmlFor="variant-select"
               className="text-[11px] text-slate-500 uppercase font-bold tracking-wider"
@@ -77,7 +77,7 @@ export function ExpeditionEngine({
               id="variant-select"
               value={selectedVariant.name}
               onChange={(e) => onUpdateDraft({ variantName: e.target.value })}
-              className="bg-transparent text-[14px] text-slate-900 font-semibold focus:outline-none cursor-pointer"
+              className="w-full min-w-0 bg-transparent text-base sm:text-[14px] text-slate-900 font-semibold focus:outline-none cursor-pointer"
             >
               {activeConfig.variants.map((v) => (
                 <option key={v.name} value={v.name} className="bg-white text-slate-900">
@@ -87,7 +87,7 @@ export function ExpeditionEngine({
             </select>
           </div>
 
-          <div className="flex flex-col gap-1 bg-slate-50 border border-slate-200 p-3 rounded-xl">
+          <div className="flex min-w-0 flex-col gap-1 bg-slate-50 border border-slate-200 p-3 rounded-xl">
             <label
               htmlFor="expedition-date"
               className="text-[11px] text-slate-500 uppercase font-bold tracking-wider"
@@ -99,11 +99,11 @@ export function ExpeditionEngine({
               type="date"
               value={draft.date}
               onChange={(e) => onUpdateDraft({ date: e.target.value })}
-              className="bg-transparent text-[14px] text-slate-900 font-semibold focus:outline-none cursor-pointer"
+              className="w-full min-w-0 bg-transparent text-base sm:text-[14px] text-slate-900 font-semibold focus:outline-none cursor-pointer"
             />
           </div>
 
-          <div className="flex flex-col gap-1 bg-slate-50 border border-slate-200 p-3 rounded-xl">
+          <div className="flex min-w-0 flex-col gap-1 bg-slate-50 border border-slate-200 p-3 rounded-xl">
             <span className="text-[11px] text-slate-500 uppercase font-bold tracking-wider">
               Musafirs (Adventurers)
             </span>
@@ -134,7 +134,7 @@ export function ExpeditionEngine({
             </div>
           </div>
 
-          <div className="flex flex-col gap-1 bg-slate-50 border border-slate-200 p-3 rounded-xl">
+          <div className="flex min-w-0 flex-col gap-1 bg-slate-50 border border-slate-200 p-3 rounded-xl">
             <label
               htmlFor="pickup-select"
               className="text-[11px] text-slate-500 uppercase font-bold tracking-wider"
@@ -145,7 +145,7 @@ export function ExpeditionEngine({
               id="pickup-select"
               value={draft.handoffLocation}
               onChange={(e) => onUpdateDraft({ handoffLocation: e.target.value })}
-              className="bg-transparent text-[14px] text-slate-900 font-semibold focus:outline-none cursor-pointer"
+              className="w-full min-w-0 bg-transparent text-base sm:text-[14px] text-slate-900 font-semibold focus:outline-none cursor-pointer"
             >
               {HANDOFF_LOCATIONS.map((loc) => (
                 <option key={loc} value={loc} className="bg-white text-slate-900">
@@ -188,7 +188,7 @@ export function ExpeditionEngine({
           <button
             type="button"
             onClick={onOpenBookingWithDraft}
-            className="w-full md:w-auto px-7 py-3.5 rounded-xl bg-primary hover:bg-sky-700 text-white text-[14px] font-bold flex items-center justify-center gap-2 shadow-lg shadow-sky-500/25 transition-all cursor-pointer whitespace-nowrap"
+            className="w-full md:w-auto px-4 sm:px-7 py-3.5 rounded-xl bg-primary hover:bg-sky-700 text-white text-[14px] font-bold flex items-center justify-center gap-2 shadow-lg shadow-sky-500/25 transition-all cursor-pointer text-center"
           >
             <span>Check Live Availability &amp; Lock Quote</span>
             <AppIcon name="arrow_forward" size={18} />

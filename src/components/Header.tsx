@@ -40,7 +40,7 @@ export function Header({
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-outline-variant/60 shadow-[0_2px_12px_rgba(15,23,42,0.06)]">
       {/* Announcement Strip */}
-      <div className="hidden lg:flex w-full bg-slate-900 text-slate-100 px-8 py-1.5 items-center justify-between text-[11px] leading-none tracking-[0.08em] font-extrabold">
+      <div className="hidden xl:flex w-full bg-slate-900 text-slate-100 px-8 py-1.5 items-center justify-between text-[11px] leading-none tracking-[0.08em] font-extrabold">
         <div className="flex items-center gap-2.5">
           <AppIcon name="bolt" size={14} className="text-secondary" />
           <span className="text-orange-400 uppercase tracking-widest font-bold whitespace-nowrap">
@@ -68,7 +68,7 @@ export function Header({
       </div>
 
       {/* Main Nav Bar */}
-      <div className="h-20 w-full px-5 md:px-8 flex items-center justify-between gap-4">
+      <div className="h-16 sm:h-20 w-full px-3 sm:px-5 md:px-8 flex items-center justify-between gap-2 sm:gap-4">
         <div className="flex items-center gap-6 min-w-0">
           <button
             type="button"
@@ -92,7 +92,7 @@ export function Header({
             </div>
           </button>
 
-          <nav className="hidden xl:flex items-center gap-5 text-[14px] font-medium">
+          <nav className="hidden 2xl:flex items-center gap-5 text-[14px] font-medium">
             {NAV_ITEMS.map((item) => {
               const isActive = activeNav === item.id;
               return (
@@ -113,7 +113,7 @@ export function Header({
           </nav>
         </div>
 
-        <div className="flex items-center gap-2.5 md:gap-3 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-2.5 md:gap-3 shrink-0">
           <a
             className="hidden sm:flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-variant transition-colors text-[14px] font-bold whitespace-nowrap shrink-0"
             href="tel:+917895401724"
@@ -125,10 +125,11 @@ export function Header({
           <button
             type="button"
             onClick={onOpenBooking}
-            className="flex items-center gap-1.5 px-4 py-2 rounded-lg bg-secondary text-white hover:bg-orange-600 transition-colors text-[14px] font-bold shadow-[0_4px_14px_0_rgba(249,115,22,0.35)] whitespace-nowrap shrink-0 cursor-pointer"
+            aria-label="Book in 60 seconds"
+            className="flex h-10 items-center justify-center gap-1.5 px-3 sm:px-4 rounded-lg bg-secondary text-white hover:bg-orange-600 transition-colors text-[14px] font-bold shadow-[0_4px_14px_0_rgba(249,115,22,0.35)] whitespace-nowrap shrink-0 cursor-pointer"
           >
             <AppIcon name="bolt" size={17} />
-            <span>Book in 60s</span>
+            <span className="hidden sm:inline">Book in 60s</span>
           </button>
 
           <button
@@ -150,7 +151,7 @@ export function Header({
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-label="Toggle navigation menu"
-            className="xl:hidden w-10 h-10 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 flex items-center justify-center shrink-0 transition-colors"
+            className="2xl:hidden w-10 h-10 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 flex items-center justify-center shrink-0 transition-colors"
           >
             <AppIcon name={mobileMenuOpen ? 'close' : 'menu'} size={21} />
           </button>
@@ -159,7 +160,7 @@ export function Header({
 
       {/* Mobile / Tablet Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="xl:hidden bg-white border-t border-slate-200 px-5 py-4 shadow-lg">
+        <div className="2xl:hidden bg-white border-t border-slate-200 px-5 py-4 shadow-lg">
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
             {NAV_ITEMS.map((item) => {
               const isActive = activeNav === item.id;

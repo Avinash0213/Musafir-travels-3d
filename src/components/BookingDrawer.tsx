@@ -94,7 +94,7 @@ export function BookingDrawer({
         aria-label="Instant Slot & Enquiry Drawer"
       >
         {/* Drawer Header */}
-        <div className="px-6 py-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <div className="px-4 sm:px-6 py-4 sm:py-5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
           <div>
             <span className="text-[11px] font-extrabold text-secondary uppercase tracking-widest">
               60-Second Dispatch Lock
@@ -114,7 +114,7 @@ export function BookingDrawer({
         </div>
 
         {/* Drawer Body */}
-        <div className="flex-1 overflow-y-auto p-6">
+        <div className="min-h-0 flex-1 overflow-y-auto p-4 sm:p-6">
           {confirmedPass ? (
             <div className="flex flex-col gap-5">
               <div className="p-5 rounded-2xl bg-sky-50 border border-sky-200 flex flex-col gap-2">
@@ -240,7 +240,7 @@ export function BookingDrawer({
               </div>
 
               {/* Date + Count */}
-              <div className="grid grid-cols-2 gap-3">
+              <div className="grid grid-cols-1 min-[400px]:grid-cols-2 gap-3">
                 <div className="flex flex-col gap-1.5">
                   <label
                     htmlFor="drawer-date"
@@ -355,7 +355,7 @@ export function BookingDrawer({
                 >
                   Promo Code (Optional)
                 </label>
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <input
                     id="drawer-promo"
                     type="text"
@@ -388,7 +388,7 @@ export function BookingDrawer({
               )}
 
               {/* Quote Summary & Submit */}
-              <div className="p-4 rounded-2xl bg-slate-900 text-white flex items-center justify-between gap-4">
+              <div className="p-4 rounded-2xl bg-slate-900 text-white flex flex-col items-stretch gap-3 min-[400px]:flex-row min-[400px]:items-center min-[400px]:justify-between">
                 <div>
                   <span className="text-[10px] uppercase tracking-wider text-slate-400 font-bold block">
                     Total Basecamp Quote
@@ -402,7 +402,7 @@ export function BookingDrawer({
                 </div>
                 <button
                   type="submit"
-                  className="px-5 py-3.5 rounded-xl bg-secondary hover:bg-orange-600 text-white text-sm font-bold flex items-center gap-1.5 shadow-lg shadow-orange-500/30 transition-colors cursor-pointer whitespace-nowrap"
+                  className="px-5 py-3.5 rounded-xl bg-secondary hover:bg-orange-600 text-white text-sm font-bold flex items-center justify-center gap-1.5 shadow-lg shadow-orange-500/30 transition-colors cursor-pointer whitespace-nowrap"
                 >
                   <AppIcon name="bolt" size={17} />
                   <span>Lock Slot Now</span>
