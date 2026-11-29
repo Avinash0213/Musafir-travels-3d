@@ -1,0 +1,6 @@
+{
+  "name": "Musafir Travel Rishikesh — 3D Himalayan Edition",
+  "description": "High-octane Garhwal Himalayan expeditions, UTDB certified whitewater rafting, 83m Mohan Chatti bungee jumping, and rapid bike dispatch from Nepali Farm Junction, Rishikesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

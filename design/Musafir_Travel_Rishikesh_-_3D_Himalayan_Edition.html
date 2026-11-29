@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary-fixed": "#c9e6ff", "on-surface": "#0f172a", "surface-tint": "#0284c7", "on-primary-container": "#ffffff", "on-error": "#ffffff", "on-tertiary": "#ffffff", "secondary": "#f97316", "on-tertiary-fixed-variant": "#004c6e", "surface-container-low": "#f8fafc", "surface-variant": "#e2e8f0", "inverse-primary": "#93ccff", "surface-container-high": "#f1f5f9", "on-secondary": "#ffffff", "surface-container-highest": "#e2e8f0", "tertiary-fixed-dim": "#89ceff", "on-background": "#0f172a", "on-error-container": "#991b1b", "surface-container": "#f8fafc", "on-primary-fixed": "#001d31", "secondary-fixed": "#ffedd5", "on-secondary-fixed-variant": "#7c2d12", "primary-fixed": "#cce5ff", "error": "#ef4444", "primary-fixed-dim": "#93ccff", "primary-container": "#0284c7", "on-surface-variant": "#475569", "on-primary": "#ffffff", "surface-dim": "#f1f5f9", "tertiary-container": "#0369a1", "secondary-fixed-dim": "#fdba74", "outline-variant": "#e2e8f0", "tertiary": "#0284c7", "on-secondary-fixed": "#431407", "inverse-surface": "#0f172a", "on-secondary-container": "#ffffff", "error-container": "#fee2e2", "on-primary-fixed-variant": "#004b73", "surface-container-lowest": "#ffffff", "secondary-container": "#f97316", "outline": "#94a3b8", "inverse-on-surface": "#f8fafc", "surface": "#ffffff", "on-tertiary-fixed": "#001e2f", "primary": "#0284c7", "background": "#f8fafc", "surface-bright": "#ffffff", "on-tertiary-container": "#f8fafc" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px" }, "spacing": { "gutter": "1.25rem", "gutter-desktop": "2rem", "margin": "1rem", "space-xs": "0.25rem", "margin-desktop": "3rem", "space-sm": "0.5rem", "space-lg": "1.5rem", "space-2xl": "4rem", "space-xl": "2.5rem", "space-md": "1rem" }, "fontFamily": { "body-md": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Syne"], "headline-lg-mobile": ["Syne"], "body-xl": ["Plus Jakarta Sans"], "headline-xl": ["Syne"], "headline-md": ["Syne"], "headline-lg": ["Syne"], "body-sm": ["Plus Jakarta Sans"], "numeric-data": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "display-hero-mobile": ["Syne"], "display-hero": ["Syne"], "headline-sm": ["Syne"], "label-lg": ["Plus Jakarta Sans"], "label-caps": ["Plus Jakarta Sans"] }, "fontSize": { "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-xl-mobile": ["32px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg-mobile": ["26px", { "lineHeight": "30px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-xl": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "headline-xl": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-md": ["24px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-lg": ["36px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "numeric-data": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "label-md": ["12px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "display-hero-mobile": ["40px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "display-hero": ["72px", { "lineHeight": "76px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-sm": ["20px", { "lineHeight": "24px", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "700" }], "label-caps": ["11px", { "lineHeight": "12px", "letterSpacing": "0.08em", "fontWeight": "800" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-xl border-b border-outline-variant/60 shadow-[0_2px_12px_rgba(15,23,42,0.06)]"><div class="hidden lg:flex w-full bg-slate-900 text-slate-100 px-gutter-desktop py-space-xs items-center justify-between font-label-caps text-label-caps"><div class="flex items-center gap-space-sm"><span class="flex h-2 w-2 relative"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span></span><span class="text-orange-400 uppercase tracking-widest font-bold">⚡ FAST 15-MIN BIKE DISPATCH AT NEPALI FARM BASE CAMP</span><span class="text-slate-500">|</span><span class="text-sky-300">UTDB GOVT APPROVED CLASS-IV WATER RUNS</span></div><div class="flex items-center gap-space-md text-slate-300"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-sky-400">verified</span> 100% Safety Gear Verified</span><span class="text-slate-500">|</span><a class="text-sky-300 hover:text-white transition-colors font-bold tracking-normal flex items-center gap-1" href="tel:+917895401724"><span class="material-symbols-outlined text-[14px]">call</span> 24/7 Hotline: +91 78954 01724</a></div></div><div class="h-20 w-full px-gutter md:px-gutter-desktop flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-space-sm group" data-path="home" href="#"><img alt="Musafir Adventure Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAK1I2-qqHkeTcCL4WrKAhOfVKTTXgJtqIfnf4kLuqPGiskMRPR86P70EEMnVUZhjaKi1QDQwlL9CCF9v1C-js11hAWHq6fqdO4GHmVXToHWCte7jwVErlI4_-PInLpzVqjuA6SeF9Ik5ovPQgyyTB7Pns-CnexMHRe-GO6CWvdsKvuEz_dE7VLs37IczrfeJDpAsha4nsS49xO7GPhwpClNK0G2s_3S8HeaD1hfc6H"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors tracking-tight leading-none">MUSAFIR</span><span class="font-label-caps text-label-caps text-primary tracking-widest leading-none mt-1 font-bold">RISHIKESH</span></div></a><nav class="hidden xl:flex items-center gap-space-lg font-label-lg text-label-lg" data-active-classes="text-primary font-bold"><a class="text-on-surface-variant hover:text-primary transition-colors font-medium" data-path="adventures-and-rentals" href="#">Adventures &amp; Rentals</a><a class="text-on-surface-variant hover:text-primary transition-colors font-medium" data-path="river-expeditions" href="#">River Expeditions</a><a class="text-on-surface-variant hover:text-primary transition-colors font-medium" data-path="packages" href="#">Packages</a><a class="text-on-surface-variant hover:text-primary transition-colors font-medium" data-path="live-availability" href="#">Live Availability</a><a class="text-on-surface-variant hover:text-primary transition-colors font-medium" data-path="why-musafir" href="#">Why Musafir</a><a class="text-on-surface-variant hover:text-primary transition-colors font-medium" data-path="reviews" href="#">Reviews</a></nav></div><div class="flex items-center gap-space-sm md:gap-space-md"><a class="hidden sm:flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-variant transition-colors font-label-lg text-label-lg" href="tel:+917895401724"><span class="material-symbols-outlined text-primary text-[18px]">call</span><span class="font-numeric-data text-[15px] font-bold leading-none">+91 78954 01724</span></a><a class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-secondary text-white hover:bg-orange-600 transition-colors font-label-lg text-label-lg shadow-[0_4px_14px_0_rgba(249,115,22,0.35)]" href="https://wa.me/917895401724"><span class="material-symbols-outlined text-[18px]">bolt</span><span>Book in 60s</span></a><div class="w-8 h-8 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0 border border-primary/20"><span class="material-symbols-outlined text-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- HERO SECTION: Experiential, Crisp Glacier Himalayan Atmosphere with 3D Scene -->
+<section class="relative w-full overflow-hidden bg-gradient-to-b from-sky-50 via-white to-surface-container-low -mt-20 pt-32 pb-space-2xl border-b border-outline-variant/40">
+<!-- Interactive 3D Himalayan Expedition Animation Scene -->
+<!-- STITCH_THREEJS_START:ANIMATION_11 class="absolute inset-0 w-full h-full pointer-events-none z-0" -->
+<div class="absolute inset-0 w-full h-full pointer-events-none z-0" style="display:block;">
+<script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+<div id="threejs-container-ANIMATION_11" style="width:100%;height:100%"></div>
+<script>
+(function() {
+  const container = document.getElementById('threejs-container-ANIMATION_11');
+  const devicePixelRatio = window.devicePixelRatio || 1;
+  // Interactive Three.js 3D Mountain & Adventure Expedition Visualization for Musafir Travel
+const container = document.getElementById('threejs-container') || document.body;
+
+const width = container.clientWidth || window.innerWidth;
+const height = container.clientHeight || window.innerHeight;
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 1000);
+camera.position.set(0, 14, 28);
+camera.lookAt(0, 2, 0);
+
+const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'high-performance' });
+renderer.setSize(width, height);
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+container.appendChild(renderer.domElement);
+
+// Lighting
+const ambientLight = new THREE.AmbientLight(0xffffff, 0.85);
+scene.add(ambientLight);
+
+const sunLight = new THREE.DirectionalLight(0xfff7ed, 1.2);
+sunLight.position.set(15, 30, 20);
+scene.add(sunLight);
+
+const blueRimLight = new THREE.DirectionalLight(0x0284c7, 1.5);
+blueRimLight.position.set(-20, 10, -15);
+scene.add(blueRimLight);
+
+// Master Group
+const expeditionGroup = new THREE.Group();
+scene.add(expeditionGroup);
+
+// 1. Procedural Low-Poly Himalayan Ridge & Mountain Peaks
+const mountainGeo = new THREE.PlaneGeometry(42, 28, 36, 24);
+const pos = mountainGeo.attributes.position;
+for (let i = 0; i < pos.count; i++) {
+  const x = pos.getX(i);
+  const y = pos.getY(i);
+  // Create natural peaks towards back, valleys towards front
+  let zElevation = 0;
+  zElevation += Math.sin(x * 0.28) * Math.cos(y * 0.22) * 2.8;
+  zElevation += Math.sin(x * 0.6 + y * 0.4) * 1.4;
+  if (y > 2) {
+    zElevation += Math.pow((y - 2) * 0.45, 1.6) * 1.8;
+  }
+  // Carve river gorge in the center
+  const riverDist = Math.abs(x - Math.sin(y * 0.35) * 3.5);
+  if (riverDist < 3.2) {
+    zElevation -= (3.2 - riverDist) * 1.2;
+  }
+  pos.setZ(i, zElevation);
+}
+mountainGeo.computeVertexNormals();
+
+const mountainMat = new THREE.MeshLambertMaterial({
+  color: 0xe0f2fe,
+  wireframe: false,
+  flatShading: true,
+  transparent: true,
+  opacity: 0.92
+});
+const mountainMesh = new THREE.Mesh(mountainGeo, mountainMat);
+mountainMesh.rotation.x = -Math.PI / 2.3;
+mountainMesh.position.set(0, -2, -6);
+expeditionGroup.add(mountainMesh);
+
+// Mountain wireframe lattice for high-tech adventure GPS feel
+const wireMat = new THREE.MeshBasicMaterial({
+  color: 0x38bdf8,
+  wireframe: true,
+  transparent: true,
+  opacity: 0.25
+});
+const mountainWire = new THREE.Mesh(mountainGeo, wireMat);
+mountainWire.rotation.x = -Math.PI / 2.3;
+mountainWire.position.set(0, -1.98, -6);
+expeditionGroup.add(mountainWire);
+
+// 2. Flowing Glacial Ganga River Ribbon
+const riverCurvePoints = [];
+for (let i = 0; i <= 24; i++) {
+  const t = (i / 24) * 26 - 13;
+  const rx = Math.sin(t * 0.3) * 3.2;
+  const ry = -1.2 + Math.sin(t * 0.2) * 0.3;
+  const rz = t;
+  riverCurvePoints.push(new THREE.Vector3(rx, ry, rz));
+}
+const riverCurve = new THREE.CatmullRomCurve3(riverCurvePoints);
+const riverTubeGeo = new THREE.TubeGeometry(riverCurve, 60, 0.85, 8, false);
+const riverMat = new THREE.MeshPhongMaterial({
+  color: 0x0284c7,
+  emissive: 0x0369a1,
+  specular: 0xbae6fd,
+  shininess: 90,
+  transparent: true,
+  opacity: 0.88,
+  wireframe: false
+});
+const riverMesh = new THREE.Mesh(riverTubeGeo, riverMat);
+expeditionGroup.add(riverMesh);
+
+// 3. Floating 3D Waypoint Beacons (Adventure POIs: Nepali Farm, Shivpuri Raft, Mohan Chatti Bungee)
+const waypoints = [
+  { name: 'Nepali Farm Base', pos: new THREE.Vector3(-4, 2.5, 4), color: 0xf97316 },
+  { name: 'Shivpuri Rapid', pos: new THREE.Vector3(2.5, 1.8, -2), color: 0x0ea5e9 },
+  { name: 'Mohan Chatti 83m', pos: new THREE.Vector3(-6.5, 5.2, -8), color: 0x10b981 }
+];
+
+const beaconGroup = new THREE.Group();
+expeditionGroup.add(beaconGroup);
+
+const pinMatArray = [];
+waypoints.forEach((wp) => {
+  const pinHolder = new THREE.Group();
+  pinHolder.position.copy(wp.pos);
+
+  // Diamond beacon
+  const diamondGeo = new THREE.OctahedronGeometry(0.7, 0);
+  const diamondMat = new THREE.MeshPhongMaterial({
+    color: wp.color,
+    emissive: wp.color,
+    emissiveIntensity: 0.45,
+    shininess: 100
+  });
+  pinMatArray.push(diamondMat);
+  const diamond = new THREE.Mesh(diamondGeo, diamondMat);
+  pinHolder.add(diamond);
+
+  // Pulse Ring
+  const ringGeo = new THREE.RingGeometry(0.5, 0.75, 16);
+  const ringMat = new THREE.MeshBasicMaterial({
+    color: wp.color,
+    side: THREE.DoubleSide,
+    transparent: true,
+    opacity: 0.6
+  });
+  const ring = new THREE.Mesh(ringGeo, ringMat);
+  ring.rotation.x = Math.PI / 2;
+  ring.position.y = -1.2;
+  pinHolder.add(ring);
+
+  // Stalker Line
+  const lineGeo = new THREE.CylinderGeometry(0.04, 0.04, 1.2, 6);
+  const lineMat = new THREE.MeshBasicMaterial({ color: wp.color, transparent: true, opacity: 0.7 });
+  const line = new THREE.Mesh(lineGeo, lineMat);
+  line.position.y = -0.6;
+  pinHolder.add(line);
+
+  beaconGroup.add(pinHolder);
+});
+
+// 4. Floating Atmospheric Cloud & Particle Drift
+const particleCount = 140;
+const particleGeo = new THREE.BufferGeometry();
+const particlePositions = new Float32Array(particleCount * 3);
+for (let i = 0; i < particleCount * 3; i += 3) {
+  particlePositions[i] = (Math.random() - 0.5) * 36;
+  particlePositions[i + 1] = Math.random() * 12 - 2;
+  particlePositions[i + 2] = (Math.random() - 0.5) * 30;
+}
+particleGeo.setAttribute('position', new THREE.BufferAttribute(particlePositions, 3));
+const particleMat = new THREE.PointsMaterial({
+  color: 0x38bdf8,
+  size: 0.22,
+  transparent: true,
+  opacity: 0.65
+});
+const particles = new THREE.Points(particleGeo, particleMat);
+expeditionGroup.add(particles);
+
+// Mouse parallax interaction
+let mouseX = 0;
+let mouseY = 0;
+let targetX = 0;
+let targetY = 0;
+
+window.addEventListener('mousemove', (e) => {
+  mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
+  mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
+});
+
+// Render Loop
+let clock = new THREE.Clock();
+
+function animate() {
+  requestAnimationFrame(animate);
+  const elapsedTime = clock.getElapsedTime();
+
+  targetX = mouseX * 0.35;
+  targetY = mouseY * 0.2;
+
+  expeditionGroup.rotation.y += (targetX - expeditionGroup.rotation.y) * 0.04;
+  expeditionGroup.rotation.x += (targetY - expeditionGroup.rotation.x) * 0.04;
+
+  // Gentle ambient float
+  expeditionGroup.position.y = Math.sin(elapsedTime * 0.8) * 0.35;
+
+  // Animate Waypoints
+  beaconGroup.children.forEach((beacon, index) => {
+    beacon.children[0].rotation.y = elapsedTime * 1.5 + index;
+    beacon.children[0].position.y = Math.sin(elapsedTime * 2 + index * 1.5) * 0.2;
+    beacon.children[1].scale.setScalar(1 + Math.sin(elapsedTime * 3 + index) * 0.3);
+  });
+
+  // Slow particle drift
+  particles.rotation.y = elapsedTime * 0.03;
+
+  renderer.render(scene, camera);
+}
+
+animate();
+
+// Resize handling
+window.addEventListener('resize', () => {
+  const w = container.clientWidth || window.innerWidth;
+  const h = container.clientHeight || window.innerHeight;
+  camera.aspect = w / h;
+  camera.updateProjectionMatrix();
+  renderer.setSize(w, h);
+});
+
+})();
+</script>
+</div>
+<!-- STITCH_THREEJS_END:ANIMATION_11 -->
+<!-- Atmospheric Ambient Backdrops -->
+<div class="absolute inset-0 pointer-events-none opacity-60 z-0">
+<div class="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-sky-200/40 blur-3xl"></div>
+<div class="absolute top-1/2 -right-20 w-[500px] h-[500px] rounded-full bg-orange-100/50 blur-[120px]"></div>
+</div>
+<!-- Editorial Scrimmed Hero Image Container -->
+<div class="absolute inset-0 opacity-15 overflow-hidden z-0">
+<div class="w-full h-full bg-cover bg-center scale-105 transform motion-safe:transition-transform duration-1000" data-alt="Cinematic moody drone view of holy Ganga river emerald waters carving through misty Garhwal Himalayan pine-covered mountain ridges at dawn, outdoor expedition atmosphere with warm saffron sunrise rim lighting, dark alpine green palette" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFSCVBQgyqx25MXT-u7qaLiAAt7bvnoxJurjT8FC5o7UQMqBiRzIsUkMheiDK59HBWvn67suasjA6_8OpK6tHqG_fVKU1hxzYD5ewo4IWDTlaJy5m23guibrXwhV2TiVqYMskR26JKLKLHzAfSnf2Ub6yo6-D0Ce9wI3_WLoYDriqDDhdFMDQireJMhcxDcitoy64wlSh8Xt16XQi7aeKb9GpzwHuk5c6LawOt1cE')"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-white/60 via-white/80 to-surface-container-low"></div>
+</div>
+<div class="relative z-10 w-full max-w-7xl mx-auto px-gutter md:px-gutter-desktop flex flex-col gap-space-xl">
+<!-- Live Beacon & Social Scarcity Strip -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="inline-flex items-center gap-2 px-space-md py-1.5 rounded-full bg-white/95 backdrop-blur-md shadow-sm border border-slate-200">
+<span class="relative flex h-2.5 w-2.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</span>
+<span class="font-label-caps text-label-caps text-secondary font-bold tracking-wider uppercase">84 Travelers Booked Today</span>
+<span class="text-slate-300 text-xs">•</span>
+<span class="font-label-caps text-label-caps text-red-600 tracking-wider uppercase font-extrabold">Only 6 Bikes Left for Weekend</span>
+</div>
+<div class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-100/70 border border-sky-200 font-label-caps text-label-caps text-sky-900 font-semibold">
+<span class="material-symbols-outlined text-sm text-primary">pin_drop</span>
+<span>Nepali Farm Basecamp Hub, Rishikesh</span>
+</div>
+</div>
+<!-- Main Persuasion Typography Block -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<h1 class="font-display-hero text-headline-xl md:text-display-hero text-slate-900 font-extrabold tracking-tight leading-none uppercase">
+            Musafir bano. <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-600 via-cyan-500 to-orange-500">Kahaniyan le jao.</span>
+</h1>
+<p class="font-body-xl text-body-xl text-slate-600 max-w-2xl font-normal leading-relaxed">
+<span class="text-slate-900 font-semibold">Ganga ke kinaare, apni raftaar mein.</span> Handcrafted Himalayan rides, untamed whitewater rapids, and stories you carry forever. 100% verified adventure fleets ready in 15 minutes.
+          </p>
+<!-- Dual High-Urgency Action Triggers -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="px-space-xl py-4 rounded-xl bg-secondary hover:bg-orange-600 text-white font-label-lg text-label-lg font-bold flex items-center gap-space-sm shadow-[0_10px_25px_rgba(249,115,22,0.35)] transition-all transform hover:-translate-y-0.5 active:scale-95" href="https://wa.me/917895401724?text=Hi%20Musafir%20Travel!%20I%20want%20to%20lock%20my%20adventure%20slot%20with%20Free%20Cancellation." target="_blank">
+<span class="material-symbols-outlined text-[20px]">bolt</span>
+<span>Lock Your Adventure (Free Cancellation)</span>
+</a>
+<a class="px-space-lg py-4 rounded-xl bg-white hover:bg-slate-50 text-slate-900 border border-slate-200 font-label-lg text-label-lg font-bold flex items-center gap-space-sm shadow-sm transition-all" href="tel:+917895401724">
+<span class="material-symbols-outlined text-primary text-[20px]">support_agent</span>
+<span>Instant Local Expert Call</span>
+</a>
+</div>
+</div>
+<!-- Live Basecamp Metric Card -->
+<div class="lg:col-span-4 flex flex-col gap-space-xs bg-white/90 backdrop-blur-xl p-space-lg rounded-2xl shadow-xl border border-slate-200/80">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps uppercase tracking-wider text-sky-700 font-bold">Real-Time Dispatch</span>
+<span class="font-label-caps text-label-caps text-primary bg-sky-50 border border-sky-200 px-2 py-0.5 rounded-full font-bold">LIVE STATUS</span>
+</div>
+<div class="flex items-baseline gap-2 pt-1">
+<span class="font-numeric-data text-numeric-data text-slate-900 font-black">10 Min</span>
+<span class="font-body-sm text-body-sm text-slate-500">avg pickup from Nepali Farm</span>
+</div>
+<div class="w-full bg-slate-100 rounded-full h-2 mt-2 overflow-hidden border border-slate-200">
+<div class="bg-primary h-full rounded-full transition-all duration-500" style="width: 82%;"></div>
+</div>
+<span class="font-body-sm text-body-sm text-slate-600 mt-1 flex items-center gap-1 font-medium">
+<span class="material-symbols-outlined text-[15px] text-secondary">flash_on</span>
+            Fleet sanitized &amp; fuel-prepped 6 mins ago
+          </span>
+</div>
+</div>
+<!-- Trust Marquee Metric Bar -->
+<div class="w-full bg-white/95 backdrop-blur-lg rounded-2xl p-space-md shadow-md border border-slate-200/80">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-md text-center md:text-left divide-y md:divide-y-0 divide-slate-100">
+<div class="flex flex-col gap-0.5 md:px-space-md py-1">
+<div class="flex items-center justify-center md:justify-start gap-1 text-secondary font-numeric-data text-headline-sm font-black">
+<span>★ 4.9/5</span>
+</div>
+<span class="font-label-caps text-label-caps text-slate-500 uppercase font-semibold">1,840+ Musafirs Served</span>
+</div>
+<div class="flex flex-col gap-0.5 md:px-space-md py-1">
+<div class="flex items-center justify-center md:justify-start gap-1 text-primary font-headline-sm font-bold">
+<span class="material-symbols-outlined text-[22px]">verified_user</span>
+<span>Govt Approved</span>
+</div>
+<span class="font-label-caps text-label-caps text-slate-500 uppercase font-semibold">Certified River &amp; Jump Guides</span>
+</div>
+<div class="flex flex-col gap-0.5 md:px-space-md py-1">
+<div class="flex items-center justify-center md:justify-start gap-1 text-slate-800 font-headline-sm font-bold">
+<span class="material-symbols-outlined text-secondary text-[22px]">currency_rupee</span>
+<span>Zero Hidden Cost</span>
+</div>
+<span class="font-label-caps text-label-caps text-slate-500 uppercase font-semibold">Transparent Invoicing</span>
+</div>
+<div class="flex flex-col gap-0.5 md:px-space-md py-1">
+<div class="flex items-center justify-center md:justify-start gap-1 text-sky-600 font-headline-sm font-bold">
+<span class="material-symbols-outlined text-[22px]">electric_bolt</span>
+<span>Nepali Farm Express</span>
+</div>
+<span class="font-label-caps text-label-caps text-slate-500 uppercase font-semibold">10-Min Highway Handoff</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE EXPEDITION ENGINE: Sticky Filter & Instant Price Quote Matrix -->
+<section class="relative w-full -mt-6 z-20 px-gutter md:px-gutter-desktop">
+<div class="max-w-6xl mx-auto bg-white/95 backdrop-blur-2xl rounded-2xl shadow-xl border border-slate-200 p-space-md md:p-space-lg">
+<!-- Selector Tabs -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-space-sm scrollbar-none" id="expedition-tabs">
+<button class="expedition-tab px-space-md py-space-sm rounded-xl font-label-lg text-label-lg font-bold flex items-center gap-2 whitespace-nowrap bg-primary text-white shadow-md transition-all" data-type="bikes" type="button">
+<span class="material-symbols-outlined text-[18px]">two_wheeler</span>
+<span>Bikes &amp; Scooters</span>
+</button>
+<button class="expedition-tab px-space-md py-space-sm rounded-xl font-label-lg text-label-lg font-bold flex items-center gap-2 whitespace-nowrap bg-slate-100 text-slate-600 hover:text-slate-900 hover:bg-slate-200 transition-all" data-type="rafting" type="button">
+<span class="material-symbols-outlined text-[18px]">kayaking</span>
+<span>River Rafting</span>
+</button>
+<button class="expedition-tab px-space-md py-space-sm rounded-xl font-label-lg text-label-lg font-bold flex items-center gap-2 whitespace-nowrap bg-slate-100 text-slate-600 hover:text-slate-900 hover:bg-slate-200 transition-all" data-type="bungee" type="button">
+<span class="material-symbols-outlined text-[18px]">paragliding</span>
+<span>83m Bungee Jump</span>
+</button>
+<button class="expedition-tab px-space-md py-space-sm rounded-xl font-label-lg text-label-lg font-bold flex items-center gap-2 whitespace-nowrap bg-slate-100 text-slate-600 hover:text-slate-900 hover:bg-slate-200 transition-all" data-type="bus" type="button">
+<span class="material-symbols-outlined text-[18px]">directions_bus</span>
+<span>Luxury Bus Connect</span>
+</button>
+<button class="expedition-tab px-space-md py-space-sm rounded-xl font-label-lg text-label-lg font-bold flex items-center gap-2 whitespace-nowrap bg-slate-100 text-slate-600 hover:text-slate-900 hover:bg-slate-200 transition-all" data-type="camping" type="button">
+<span class="material-symbols-outlined text-[18px]">cabin</span>
+<span>Riverside Camp Combo</span>
+</button>
+</div>
+<!-- Configurator Controls -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-space-md pt-space-sm">
+<div class="flex flex-col gap-1 bg-slate-50 border border-slate-200 p-space-sm rounded-xl">
+<label class="font-label-caps text-label-caps text-slate-500 uppercase font-bold tracking-wider">Select Ride / Variant</label>
+<select class="bg-transparent font-label-lg text-label-lg text-slate-900 font-semibold focus:outline-none cursor-pointer" id="variant-select">
+<option class="bg-white text-slate-900" value="Himalayan 411">Royal Enfield Himalayan 411</option>
+<option class="bg-white text-slate-900" value="Classic 350">Classic 350 Stealth Black</option>
+<option class="bg-white text-slate-900" value="Activa 6G">Honda Activa 6G Premium</option>
+<option class="bg-white text-slate-900" value="Hunter 350">Hunter 350 Urban Explorer</option>
+</select>
+</div>
+<div class="flex flex-col gap-1 bg-slate-50 border border-slate-200 p-space-sm rounded-xl">
+<label class="font-label-caps text-label-caps text-slate-500 uppercase font-bold tracking-wider">Travel Date</label>
+<input class="bg-transparent font-label-lg text-label-lg text-slate-900 font-semibold focus:outline-none cursor-pointer" id="expedition-date" type="date" value="2025-05-18"/>
+</div>
+<div class="flex flex-col gap-1 bg-slate-50 border border-slate-200 p-space-sm rounded-xl">
+<label class="font-label-caps text-label-caps text-slate-500 uppercase font-bold tracking-wider">Musafirs (Adventurers)</label>
+<div class="flex items-center justify-between">
+<button class="w-7 h-7 rounded-lg bg-slate-200 text-slate-900 font-black flex items-center justify-center hover:bg-slate-300 transition-colors" id="dec-count" type="button">-</button>
+<span class="font-numeric-data text-headline-sm font-bold text-primary" id="traveler-count">2</span>
+<button class="w-7 h-7 rounded-lg bg-slate-200 text-slate-900 font-black flex items-center justify-center hover:bg-slate-300 transition-colors" id="inc-count" type="button">+</button>
+</div>
+</div>
+<div class="flex flex-col gap-1 bg-slate-50 border border-slate-200 p-space-sm rounded-xl">
+<label class="font-label-caps text-label-caps text-slate-500 uppercase font-bold tracking-wider">Handoff Location</label>
+<select class="bg-transparent font-label-lg text-label-lg text-slate-900 font-semibold focus:outline-none cursor-pointer" id="pickup-select">
+<option class="bg-white text-slate-900" value="Nepali Farm Base">Nepali Farm Hub (Express 0m)</option>
+<option class="bg-white text-slate-900" value="Tapovan / Laxman Jhula">Doorstep: Tapovan / Laxman Jhula</option>
+<option class="bg-white text-slate-900" value="Rishikesh Railway">Rishikesh Railway Stn Drop</option>
+<option class="bg-white text-slate-900" value="Jolly Grant Airport">Dehradun Airport Handoff</option>
+</select>
+</div>
+</div>
+<!-- Action Footer with Live Calculation -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-space-md pt-space-md mt-space-sm border-t border-slate-100">
+<div class="flex items-center gap-space-md w-full md:w-auto">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-slate-500 uppercase font-bold">Instant Live Quote</span>
+<div class="flex items-baseline gap-1">
+<span class="font-numeric-data text-numeric-data text-primary font-black" id="calc-price">₹990</span>
+<span class="font-body-sm text-body-sm text-slate-500">/ day base</span>
+</div>
+</div>
+<div class="h-8 w-px bg-slate-200 hidden sm:block"></div>
+<div class="hidden sm:flex flex-col">
+<span class="font-label-caps text-label-caps text-secondary font-bold">FREE INCLUSIONS</span>
+<span class="font-body-sm text-body-sm text-slate-600">ISI Helmet • 24/7 Roadside Aid • Fuel Support</span>
+</div>
+</div>
+<button class="w-full md:w-auto px-space-xl py-3.5 rounded-xl bg-primary hover:bg-sky-700 text-white font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-sm shadow-lg shadow-sky-500/25 transition-all" id="book-instant-cta" type="button">
+<span>Check Live Availability &amp; WhatsApp Quote</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- POPULAR EXPEDITIONS: Scarcity & High Adrenaline Visual Grid -->
+<section class="w-full py-space-2xl px-gutter md:px-gutter-desktop bg-surface-container-low">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-2">
+<span class="h-2 w-2 rounded-full bg-secondary"></span>
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase font-extrabold">LIMITED CAPACITY EXPEDITIONS</span>
+</div>
+<h2 class="font-headline-xl text-headline-lg md:text-headline-xl text-slate-900 font-extrabold tracking-tight">
+            Grab Yours Before Slots Fill Today
+          </h2>
+<p class="font-body-md text-body-md text-slate-600 max-w-xl">
+            Strict Uttarakhand river permit quotas and peak Himalayan riding weekends mean limited capacity. Real-time fleet status updated continuously.
+          </p>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary hover:text-sky-700 font-bold transition-colors" href="tel:+917895401724">
+<span>Need custom group dispatch? Call +91 78954 01724</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- 4 High-Converting Expedition Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Card 1: Royal Enfield Fleet -->
+<div class="group flex flex-col rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1">
+<div class="relative w-full h-56 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="Royal Enfield Himalayan 411 adventure motorcycle parked beside the turquoise Ganga river gravel bank near Rishikesh with steep misty Himalayan foothills in background, sharp focus, metallic green and matte black styling" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC0tKxqIjZAyAxApzyqskVH0DjpfND1g5Qxl6h2YvXpBhuGbce24X8dBW5sG_1CTO7rcwpFYshkMX3il9WBNNM4duwDShqoDvFquWdC9m9mRXwFxYmNgH6Z1aLegJWJE70BFPvq3QNcvkCEQ_u6R67ZbZHAxrVJBpRiwnJe2AgXqNpEsFhfcxiUfEx2OydXy9MvE3QI7JDNx7pqSI95HbzD7F46ryLB5p2FE02e_ek')"></div>
+<div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-orange-500 text-white font-label-caps text-label-caps font-extrabold flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-[13px]">alarm</span>
+<span>Only 3 Left for Tomorrow</span>
+</div>
+<div class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-white/90 backdrop-blur-md font-label-caps text-label-caps text-slate-800 font-bold border border-slate-200">
+              Nepali Farm Fleet Hub
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-sky-700 font-bold">TWO WHEELER FLEET</span>
+<span class="font-label-caps text-label-caps text-orange-600 font-bold">★ 4.96 (640+)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-slate-900 font-bold leading-tight group-hover:text-primary transition-colors">
+                Royal Enfield Classic 350 &amp; Himalayan 411
+              </h3>
+<p class="font-body-sm text-body-sm text-slate-600">
+                Fully serviced adventure bikes with dual ABS. Free sanitised ISI helmet, toolkit, and mountain route cheat-sheet.
+              </p>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs border-t border-slate-100">
+<div class="flex items-baseline justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-slate-400">DAILY DISPATCH RATE</span>
+<span class="font-numeric-data text-headline-sm font-black text-slate-900">₹990<span class="text-xs font-normal text-slate-500"> /day</span></span>
+</div>
+<span class="font-label-caps text-label-caps text-sky-700 bg-sky-50 border border-sky-200 px-2 py-1 rounded font-bold">Zero Dep On Spot</span>
+</div>
+<a class="w-full py-2.5 rounded-lg bg-sky-50 hover:bg-primary text-sky-700 hover:text-white font-label-md text-label-md font-bold text-center transition-colors flex items-center justify-center gap-1.5" href="https://wa.me/917895401724?text=Reserve%20Royal%20Enfield%20at%20Nepali%20Farm" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>One-Click WhatsApp Reserve</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 2: Shivpuri Whitewater Rafting -->
+<div class="group flex flex-col rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1">
+<div class="relative w-full h-56 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="White water rafting boat surging through intense turbulent Class IV rapids on the Ganga river near Shivpuri Rishikesh, rafters in high-visibility red jackets and safety helmets paddling aggressively under dramatic sky" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAdF_ewZu6_9fuwLScP4aSqsmdBxTE9BN6ZZve-6RZwHMbhd_16y8hA1qoal0GfARMQiX_ib7a8G4ux7LLePUJej9mGQT1dtzNEU5WNSaBG1A2u5QJz0fUYJqvvXYgPlkpOgEea1H3tPnYQdBb-mRqlM3OlGWjg37ykk6eU7SSeEbUxPu8W54-n-cA07KTBjeOFoYAizf23d4weCEnvOwem2xX04QY4kdxNEHoY3tg')"></div>
+<div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-sky-600 text-white font-label-caps text-label-caps font-extrabold flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+<span>Most Thrilling 2025</span>
+</div>
+<div class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-white/90 backdrop-blur-md font-label-caps text-label-caps text-orange-600 font-bold border border-slate-200">
+              Limited River Permits Today
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-sky-700 font-bold">GRADE III-IV RAPIDS</span>
+<span class="font-label-caps text-label-caps text-orange-600 font-bold">★ 4.98 (920+)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-slate-900 font-bold leading-tight group-hover:text-primary transition-colors">
+                Shivpuri to NIM Beach Whitewater (16KM / 24KM)
+              </h3>
+<p class="font-body-sm text-body-sm text-slate-600">
+                Features Roller Coaster, Golf Course rapids, 25-ft cliff jumping, and body surfing with IRF-licensed rescue kayakers.
+              </p>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs border-t border-slate-100">
+<div class="flex items-baseline justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-slate-400">ALL-INCLUSIVE PASS</span>
+<span class="font-numeric-data text-headline-sm font-black text-slate-900">₹799<span class="text-xs font-normal text-slate-500"> /person</span></span>
+</div>
+<span class="font-label-caps text-label-caps text-sky-700 bg-sky-50 border border-sky-200 px-2 py-1 rounded font-bold">Govt Gear Incl.</span>
+</div>
+<a class="w-full py-2.5 rounded-lg bg-sky-50 hover:bg-primary text-sky-700 hover:text-white font-label-md text-label-md font-bold text-center transition-colors flex items-center justify-center gap-1.5" href="https://wa.me/917895401724?text=Reserve%20Shivpuri%20Rafting%2016km" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Lock Rafting Slots</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Card 3: India's Highest Bungee Jump 83m -->
+<div class="group flex flex-col rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1">
+<div class="relative w-full h-56 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="A daring adventurer bungee jumping off an 83-meter high cantilever platform over a deep green valley gorge in Mohan Chatti Rishikesh with arms spread wide in freefall, hyper dynamic extreme sports angle" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrp_zBqt4JRgNS9CFwIHw-JjKpLCkZnx5F_Czpc6hmGQKqTweg1_CcOKBL_4Ge6_cMsdPRDBUum_C9zAgIMdM0FV1lWvRBpE1aiW2mC9vlUlAXR9RtrSflud8SRLhq0fOk9MJ8nAGc_GwRVMYMBFcQTq1InSafff6AtagiImz2sm4PouXJ1QAl_GWkfZm0vkzmGyEYlR_ppCHGcwVKuousVJ8F11J5AWTbqr3nDdE')"></div>
+<div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-900 text-sky-300 font-label-caps text-label-caps font-extrabold flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-[13px]">military_tech</span>
+<span>Adrenaline Bucket List</span>
+</div>
+<div class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-white/90 backdrop-blur-md font-label-caps text-label-caps text-slate-800 font-bold border border-slate-200">
+              Mohan Chatti Zone
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-sky-700 font-bold">INDIA'S HIGHEST 83M</span>
+<span class="font-label-caps text-label-caps text-orange-600 font-bold">★ 4.99 (480+)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-slate-900 font-bold leading-tight group-hover:text-primary transition-colors">
+                India's Highest 83m Mohan Chatti Bungee Jump
+              </h3>
+<p class="font-body-sm text-body-sm text-slate-600">
+                Engineered to New Zealand safety standards. Operated by ex-army jump masters. Includes official Dare to Jump certificate.
+              </p>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs border-t border-slate-100">
+<div class="flex items-baseline justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-slate-400">CONFIRMED SLOT RATE</span>
+<span class="font-numeric-data text-headline-sm font-black text-slate-900">₹3,550<span class="text-xs font-normal text-slate-500"> /jump</span></span>
+</div>
+<span class="font-label-caps text-label-caps text-orange-700 bg-orange-50 border border-orange-200 px-2 py-1 rounded font-bold">Shuttle Avail</span>
+</div>
+<a class="w-full py-2.5 rounded-lg bg-sky-50 hover:bg-primary text-sky-700 hover:text-white font-label-md text-label-md font-bold text-center transition-colors flex items-center justify-center gap-1.5" href="https://wa.me/917895401724?text=Book%2083m%20Bungee%20Jump%20Mohan%20Chatti" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Reserve Jump Slot</span>
+</a>
+</div>
+</div>
+<!-- Card 4: Luxury Bus Connect -->
+<div class="group flex flex-col rounded-2xl bg-white border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1">
+<div class="relative w-full h-56 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" data-alt="Modern luxury multi-axle sleeper Volvo bus driving on smooth mountain highway approach to Rishikesh against Himalayan twilight sky with amber interior LED reading lights visible" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjk-OxPHdsqq7MQW3dP4ehhpdRhMQjx-B9-abEEspxyzssTV-V-HIwdT2puTeX7PQZzlyopNMWKauTFajmL3tokzEYYWu4A3F5aA5iHaoLFpnxJLsnGoiRqAEuhth5gmAHeLNuHtrGNvQFLWnVE7wDif5RFl7e03e5j-1XuUAqsfjI7BoV3hlF2WLMD7MYkfNKBlUP3YeKOAQZniubPpZzMzkVKdzaR8tglICfx70')"></div>
+<div class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-sky-900 text-sky-200 font-label-caps text-label-caps font-extrabold flex items-center gap-1 shadow-md">
+<span class="material-symbols-outlined text-[13px]">airline_seat_recline_extra</span>
+<span>Express Overnight</span>
+</div>
+<div class="absolute bottom-3 left-3 px-2 py-0.5 rounded bg-white/90 backdrop-blur-md font-label-caps text-label-caps text-primary font-bold border border-slate-200">
+              Direct Nepali Farm Drop
+            </div>
+</div>
+<div class="p-space-md flex flex-col flex-1 justify-between gap-space-md">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-sky-700 font-bold">INTERCITY TRANSIT</span>
+<span class="font-label-caps text-label-caps text-orange-600 font-bold">★ 4.89 (310+)</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-slate-900 font-bold leading-tight group-hover:text-primary transition-colors">
+                Overnight Volvo &amp; Luxury Sleeper Connect
+              </h3>
+<p class="font-body-sm text-body-sm text-slate-600">
+                From Delhi (Kashmere Gate/ISBT), Chandigarh, and Dehradun. Get dropped directly at our Nepali Farm Basecamp to ride instantly.
+              </p>
+</div>
+<div class="flex flex-col gap-space-sm pt-space-xs border-t border-slate-100">
+<div class="flex items-baseline justify-between">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps text-slate-400">STARTING FARE</span>
+<span class="font-numeric-data text-headline-sm font-black text-slate-900">₹650<span class="text-xs font-normal text-slate-500"> /seat</span></span>
+</div>
+<span class="font-label-caps text-label-caps text-sky-700 bg-sky-50 border border-sky-200 px-2 py-1 rounded font-bold">AC Recliner</span>
+</div>
+<a class="w-full py-2.5 rounded-lg bg-sky-50 hover:bg-primary text-sky-700 hover:text-white font-label-md text-label-md font-bold text-center transition-colors flex items-center justify-center gap-1.5" href="https://wa.me/917895401724?text=Book%20Volvo%20Bus%20Seat%20to%20Rishikesh" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Check Bus Timings</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PSYCHOLOGY TRIGGER SECTION: 'Why 94% of Travelers Regret Waiting' vs 'The Musafir Guarantee' -->
+<section class="w-full py-space-2xl bg-white px-gutter md:px-gutter-desktop border-y border-slate-200/80">
+<div class="max-w-6xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col text-center items-center gap-space-xs max-w-2xl mx-auto">
+<span class="font-label-caps text-label-caps text-secondary font-bold tracking-widest uppercase">HONEST MOUNTAIN TRUTH</span>
+<h2 class="font-headline-xl text-headline-lg md:text-headline-xl text-slate-900 font-extrabold tracking-tight">
+          Why 94% of Travelers Regret Waiting in Rishikesh
+        </h2>
+<p class="font-body-md text-body-md text-slate-600">
+          Booking haphazardly on the street vs locking with certified locals at Nepali Farm basecamp makes or breaks your mountain memories.
+        </p>
+</div>
+<!-- Contrast Comparison Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg items-stretch">
+<!-- Negative Column: Street Agents & Haphazard Booking -->
+<div class="rounded-2xl bg-rose-50/50 border border-rose-200 p-space-lg flex flex-col justify-between gap-space-md shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm border-b border-rose-200">
+<div class="flex items-center gap-2 text-rose-700">
+<span class="material-symbols-outlined text-2xl">cancel</span>
+<span class="font-headline-sm text-headline-sm font-bold">Unregulated Street Operators</span>
+</div>
+<span class="font-label-caps text-label-caps text-rose-700 bg-rose-100 border border-rose-200 px-2 py-0.5 rounded font-bold">High Regret Rate</span>
+</div>
+<ul class="flex flex-col gap-space-sm font-body-md text-body-md text-slate-700">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-rose-600 text-[20px] shrink-0 mt-0.5">close</span>
+<span><strong>Overpriced surge rates:</strong> Charged double once you reach Laxman Jhula or Tapovan tired with heavy luggage.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-rose-600 text-[20px] shrink-0 mt-0.5">close</span>
+<span><strong>Worn-out unserviced bikes:</strong> Bald tires, faulty mountain brakes, zero breakdown support on steep curves to Chopta.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-rose-600 text-[20px] shrink-0 mt-0.5">close</span>
+<span><strong>Overcrowded rafts:</strong> Stuffed boats with uncertified seasonal paddles risking Class IV rapid capsizing.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-rose-600 text-[20px] shrink-0 mt-0.5">close</span>
+<span><strong>Vague booking promises:</strong> Hidden gear fees, sudden permit cancellations, no paper or digital tax receipts.</span>
+</li>
+</ul>
+</div>
+<div class="p-space-sm rounded-xl bg-white border border-rose-100 text-rose-800 font-body-sm text-body-sm text-center font-medium">
+            Result: 3-4 hours wasted haggling, unsafe equipment, ruined itinerary.
+          </div>
+</div>
+<!-- Positive Column: The Musafir Guarantee -->
+<div class="rounded-2xl bg-sky-50/70 border-2 border-sky-300 p-space-lg flex flex-col justify-between gap-space-md shadow-lg relative overflow-hidden">
+<div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-sky-200/50 blur-2xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-md relative z-10">
+<div class="flex items-center justify-between pb-space-sm border-b border-sky-200">
+<div class="flex items-center gap-2 text-sky-800">
+<span class="material-symbols-outlined text-2xl text-sky-600">verified</span>
+<span class="font-headline-sm text-headline-sm font-bold">The Musafir Guarantee</span>
+</div>
+<span class="font-label-caps text-label-caps text-sky-800 bg-sky-100 border border-sky-300 px-2 py-0.5 rounded font-bold">100% Peace of Mind</span>
+</div>
+<ul class="flex flex-col gap-space-sm font-body-md text-body-md text-slate-800">
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-sky-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>100% Inspected Adventure Machines:</strong> Front-to-back pre-ride diagnostics, brand new tires, dual ISI sanitized helmets.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-sky-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Licensed Elite River Guides:</strong> UTDB and IRF-accredited rescue guides with specialized high-volume rapids experience.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-sky-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Direct Nepali Farm Pickup:</strong> Zero town traffic hassle. Hop off your bus and hit the mountain road in 10 minutes flat.</span>
+</li>
+<li class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-sky-600 text-[20px] shrink-0 mt-0.5">check_circle</span>
+<span><strong>Instant WhatsApp Invoices:</strong> 100% fixed transparent pricing with free date swaps up to 24 hours prior.</span>
+</li>
+</ul>
+</div>
+<div class="p-space-md rounded-xl bg-primary text-white flex items-center justify-between relative z-10 shadow-md">
+<div class="flex flex-col">
+<span class="font-label-caps text-label-caps uppercase font-bold text-sky-100">Our Himalayan Promise</span>
+<span class="font-label-lg text-label-lg font-bold">You make memories. We handle every bolt, permit, and paddle.</span>
+</div>
+<span class="material-symbols-outlined text-3xl">handshake</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3-STEP HASSLE-FREE BOOKING JOURNEY: 'From Phone to Ganga in 15 Mins' -->
+<section class="w-full py-space-2xl px-gutter md:px-gutter-desktop bg-surface">
+<div class="max-w-6xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-primary tracking-widest uppercase font-extrabold">EFFORTLESS PROTOCOL</span>
+<h2 class="font-headline-xl text-headline-lg md:text-headline-xl text-slate-900 font-extrabold tracking-tight">
+            From Phone to Ganga in 15 Minutes
+          </h2>
+<p class="font-body-md text-body-md text-slate-600 max-w-xl">
+            No endless paperwork. No passport surrender. We engineered Uttarakhand's fastest mountain adventure boarding system.
+          </p>
+</div>
+<div class="flex items-center gap-space-sm bg-sky-50 border border-sky-200 px-3 py-1.5 rounded-full">
+<span class="flex h-3 w-3 relative">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</span>
+<span class="font-label-md text-label-md text-sky-800 font-bold">Nepali Farm Base Active Right Now</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg relative">
+<!-- Step 1 -->
+<div class="relative flex flex-col gap-space-md bg-white border border-slate-200 p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center font-headline-sm font-bold">01</span>
+<span class="material-symbols-outlined text-sky-600 text-2xl">touch_app</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-slate-900 font-bold">Pick Machine or Rapid</h3>
+<p class="font-body-md text-body-md text-slate-600">
+              Select your bike, raft distance, or jump pass online. Zero upfront advance required for general weekend inquiries.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 font-label-caps text-label-caps text-primary font-bold">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Zero Upfront Commitment</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="relative flex flex-col gap-space-md bg-white border border-slate-200 p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="w-12 h-12 rounded-xl bg-orange-100 text-secondary flex items-center justify-center font-headline-sm font-bold">02</span>
+<span class="material-symbols-outlined text-secondary text-2xl">quickreply</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-slate-900 font-bold">Instant WhatsApp Dispatch</h3>
+<p class="font-body-md text-body-md text-slate-600">
+              Get photos of your exact vehicle number plate, digital license verify link, and customized route tips directly on WhatsApp.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 font-label-caps text-label-caps text-secondary font-bold">
+<span class="material-symbols-outlined text-[16px]">image</span>
+<span>Live Bike &amp; Gear Checklist Sent</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="relative flex flex-col gap-space-md bg-white border border-slate-200 p-space-lg rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between">
+<span class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center font-headline-sm font-bold">03</span>
+<span class="material-symbols-outlined text-sky-600 text-2xl">two_wheeler</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-headline-sm text-headline-sm text-slate-900 font-bold">Handoff &amp; Ride Free</h3>
+<p class="font-body-md text-body-md text-slate-600">
+              Hop off your bus at Nepali Farm Bypass junction, test ride, collect helmets, and roar towards Devprayag or Marine Drive.
+            </p>
+</div>
+<div class="pt-space-sm flex items-center gap-1 font-label-caps text-label-caps text-primary font-bold">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Nepali Farm or Hotel Drop</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SOCIAL PROOF & LIVE ADVENTURE FEED: Real Stories from Real Musafirs -->
+<section class="w-full py-space-2xl bg-surface-container-low px-gutter md:px-gutter-desktop border-t border-slate-200">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-caps text-label-caps text-secondary tracking-widest uppercase font-extrabold">RAW MOUNTAIN REVIEWS</span>
+<h2 class="font-headline-xl text-headline-lg md:text-headline-xl text-slate-900 font-extrabold tracking-tight">
+            Real Stories from Real Musafirs
+          </h2>
+<p class="font-body-md text-body-md text-slate-600 max-w-xl">
+            Over 1,840 adventurous souls have roamed the Garhwal bends with our machines and guides. Here is what they experienced.
+          </p>
+</div>
+<div class="flex items-center gap-2 bg-white border border-slate-200 p-space-sm rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-secondary text-2xl">star</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-slate-900">4.97 / 5.0 Star Rating</span>
+<span class="font-body-sm text-body-sm text-slate-500">Google Reviews &amp; Direct WhatsApp Logs</span>
+</div>
+</div>
+</div>
+<!-- Testimonial Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<!-- Review 1 -->
+<div class="flex flex-col justify-between bg-white border border-slate-200 p-space-lg rounded-2xl shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-secondary text-sm">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<span class="font-label-caps text-label-caps text-sky-700 font-bold">Chopta Circuit</span>
+</div>
+<p class="font-body-md text-body-md text-slate-700 italic leading-relaxed">
+              “Rented the Himalayan 411 for 3 days to Chopta and Tungnath. Smooth as butter. The Nepali Farm team even gave us bungee tips and adjusted the clutch for high-altitude climbing before handoff!”
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-md border-t border-slate-100 mt-space-md">
+<div class="w-10 h-10 rounded-full bg-sky-100 text-sky-700 font-bold flex items-center justify-center">RM</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-slate-900">Rohan M.</span>
+<span class="font-body-sm text-body-sm text-slate-500">Bangalore • Verified Himalayan Rider</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="flex flex-col justify-between bg-white border border-slate-200 p-space-lg rounded-2xl shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-secondary text-sm">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<span class="font-label-caps text-label-caps text-sky-700 font-bold">24KM Marine Drive</span>
+</div>
+<p class="font-body-md text-body-md text-slate-700 italic leading-relaxed">
+              “Did the 24km rafting from Marine Drive down to Rishikesh. The guides were unbelievable professionals—they let us cliff jump twice and kept our group in high spirits through the biggest rapids!”
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-md border-t border-slate-100 mt-space-md">
+<div class="w-10 h-10 rounded-full bg-orange-100 text-secondary font-bold flex items-center justify-center">SF</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-slate-900">Simran &amp; Friends</span>
+<span class="font-body-sm text-body-sm text-slate-500">Delhi • Class IV Rapids Expedition</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="flex flex-col justify-between bg-white border border-slate-200 p-space-lg rounded-2xl shadow-sm">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1 text-secondary text-sm">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+</div>
+<span class="font-label-caps text-label-caps text-sky-700 font-bold">Solo Bike Rental</span>
+</div>
+<p class="font-body-md text-body-md text-slate-700 italic leading-relaxed">
+              “Spontaneous solo trip. Sent a WhatsApp at 8:00 AM, arrived at Nepali Farm, and was riding along the Ganga by 8:30 AM. Zero hassles, brand new helmet, cleanest process ever.”
+            </p>
+</div>
+<div class="flex items-center gap-space-sm pt-space-md border-t border-slate-100 mt-space-md">
+<div class="w-10 h-10 rounded-full bg-slate-100 text-slate-800 font-bold flex items-center justify-center">AK</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-slate-900">Arjun K.</span>
+<span class="font-body-sm text-body-sm text-slate-500">Mumbai • Solo Classic 350 Rental</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- NEPALI FARM BASECAMP GEO FOCUS & INTERACTIVE FAQ -->
+<section class="w-full py-space-2xl px-gutter md:px-gutter-desktop bg-white">
+<div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+<!-- Basecamp Hub Geo Card (5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md bg-slate-50 border border-slate-200 p-space-lg rounded-2xl shadow-sm">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-secondary uppercase font-bold">STRATEGIC BASECAMP LOCATION</span>
+<h3 class="font-headline-sm text-headline-sm text-slate-900 font-bold">Nepali Farm Junction Base</h3>
+<p class="font-body-sm text-body-sm text-slate-600">
+            Plot 14, Haridwar-Rishikesh Bypass, Nepali Farm Junction, Rishikesh, Uttarakhand 249204.
+          </p>
+</div>
+<!-- Static Location Map Container -->
+<div class="w-full h-48 bg-cover bg-center rounded-xl shadow-inner relative overflow-hidden flex items-end p-space-sm border border-slate-200" data-location="Nepali Farm Rishikesh, Uttarakhand" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkebeYQptRn6uOsuKaC_UQ8Xcs1mm8iJ_Rc5ezikZRMNGtJiMgggR5DDQtUYG1snEqwMfyjs_b5rQx9VMAz0g6e3KlHRcHFwPIS1nDk8HJ__NfMjgAW4KzSL2kOTdNjpb21_EJink1Tdr6e_3bPvd5iWtAyVN6YqyQa2TXnJ7wU4mMOj7eodclOIhzMIEcoJON4F9H07IuUD6yMLo9HoJFibXqRnM4FDJW_JViHbo')">
+<div class="px-space-sm py-1 bg-white/95 backdrop-blur-md rounded text-primary font-label-caps text-label-caps font-bold flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">pin_drop</span>
+<span>Musafir Basecamp Handoff Point</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs font-body-sm text-body-sm">
+<div class="flex items-center justify-between p-2 rounded-lg bg-white border border-slate-200">
+<span class="text-slate-600">From Haridwar Railway Stn</span>
+<span class="font-bold text-slate-900">25 Mins</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-white border border-slate-200">
+<span class="text-slate-600">From Rishikesh City Center</span>
+<span class="font-bold text-slate-900">12 Mins</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-white border border-slate-200">
+<span class="text-slate-600">From Jolly Grant Airport</span>
+<span class="font-bold text-slate-900">20 Mins</span>
+</div>
+</div>
+<a class="w-full py-3 rounded-xl bg-sky-50 hover:bg-sky-100 border border-sky-200 text-primary font-label-md text-label-md font-bold text-center flex items-center justify-center gap-1.5 transition-colors" href="https://maps.google.com" target="_blank">
+<span class="material-symbols-outlined text-[18px]">near_me</span>
+<span>Open Direct Google Maps Navigation</span>
+</a>
+</div>
+<!-- FAQ Accordion (7 cols) -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="flex flex-col gap-1">
+<span class="font-label-caps text-label-caps text-primary uppercase font-bold">EVERY QUESTION ANSWERED</span>
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-slate-900 font-extrabold tracking-tight">
+            Expedition &amp; Rental FAQs
+          </h2>
+</div>
+<div class="flex flex-col gap-space-sm" id="faq-container">
+<!-- FAQ 1 -->
+<div class="faq-item rounded-xl bg-slate-50 border border-slate-200 overflow-hidden">
+<button class="faq-btn w-full p-space-md text-left flex items-center justify-between gap-2 font-headline-sm text-[17px] text-slate-900 font-bold hover:text-primary transition-colors" type="button">
+<span>What documents are required to rent a motorcycle or scooty?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-answer px-space-md pb-space-md font-body-md text-body-md text-slate-600 hidden">
+              You only need an original valid Driving License (Motorcycle with Gear for bikes, or non-gear for scooties) and one government photo ID proof (Aadhaar or Voter ID). We take zero security deposit on Indian ID verified rentals.
+            </div>
+</div>
+<!-- FAQ 2 -->
+<div class="faq-item rounded-xl bg-slate-50 border border-slate-200 overflow-hidden">
+<button class="faq-btn w-full p-space-md text-left flex items-center justify-between gap-2 font-headline-sm text-[17px] text-slate-900 font-bold hover:text-primary transition-colors" type="button">
+<span>Can beginners and non-swimmers do the Shivpuri 16km rafting?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-answer px-space-md pb-space-md font-body-md text-body-md text-slate-600 hidden">
+              Yes, absolutely. Over 75% of our rafters are non-swimmers. You will be equipped with high-buoyancy life jackets (US Coast Guard approved equivalent) and an international rescue-certified river guide commands each raft.
+            </div>
+</div>
+<!-- FAQ 3 -->
+<div class="faq-item rounded-xl bg-slate-50 border border-slate-200 overflow-hidden">
+<button class="faq-btn w-full p-space-md text-left flex items-center justify-between gap-2 font-headline-sm text-[17px] text-slate-900 font-bold hover:text-primary transition-colors" type="button">
+<span>Why should I pick up my bike at Nepali Farm instead of Tapovan?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-answer px-space-md pb-space-md font-body-md text-body-md text-slate-600 hidden">
+              Nepali Farm sits right at the Rishikesh-Haridwar-Dehradun bypass junction. By collecting your vehicle here, you skip 60-90 minutes of chaotic Rishikesh city market traffic and immediately hit the wide mountain highway towards Badrinath/Kedarnath routes or Shivpuri rafting spots.
+            </div>
+</div>
+<!-- FAQ 4 -->
+<div class="faq-item rounded-xl bg-slate-50 border border-slate-200 overflow-hidden">
+<button class="faq-btn w-full p-space-md text-left flex items-center justify-between gap-2 font-headline-sm text-[17px] text-slate-900 font-bold hover:text-primary transition-colors" type="button">
+<span>What is your cancellation and weather refund policy?</span>
+<span class="material-symbols-outlined text-primary transition-transform duration-200">expand_more</span>
+</button>
+<div class="faq-answer px-space-md pb-space-md font-body-md text-body-md text-slate-600 hidden">
+              We offer 100% free date rescheduling. In case the river authority halts rafting due to water discharge, or weather prevents jumps, you receive an immediate 100% refund with zero cancellation deductions.
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BOTTOM HIGH-CONVERSION BANNER: 'Safar tumhara. Saath Musafir ka.' -->
+<section class="w-full py-space-2xl px-gutter md:px-gutter-desktop bg-surface-container-low">
+<div class="max-w-6xl mx-auto rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-sky-950 p-space-xl md:p-space-2xl shadow-2xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-space-xl">
+<!-- Glow ambient flare -->
+<div class="absolute -left-20 -bottom-20 w-80 h-80 rounded-full bg-orange-500/20 blur-3xl pointer-events-none"></div>
+<div class="absolute right-0 top-0 w-80 h-80 rounded-full bg-sky-500/25 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-sm relative z-10 max-w-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/20 border border-orange-400/30 text-orange-300 font-label-caps text-label-caps font-bold w-fit">
+<span class="material-symbols-outlined text-sm">local_activity</span>
+<span>SPECIAL PROMO: CODE "MUSAFIR2025"</span>
+</div>
+<h2 class="font-headline-xl text-headline-lg md:text-headline-xl text-white font-extrabold tracking-tight leading-tight">
+          Safar tumhara. <br/>
+<span class="text-sky-400">Saath Musafir ka.</span>
+</h2>
+<p class="font-body-lg text-body-xl text-slate-300">
+          Planning your weekend in the holy valley? Quote code <span class="text-orange-400 font-bold">MUSAFIR2025</span> on WhatsApp to claim a free second ISI helmet upgrade and an offline Garhwal Himalayan waterfall route map.
+        </p>
+<div class="flex items-center gap-space-md pt-2">
+<div class="flex items-center gap-1.5 text-sky-400 font-bold font-numeric-data text-headline-sm">
+<span class="material-symbols-outlined text-2xl">call</span>
+<a class="hover:underline" href="tel:+917895401724">+91 78954 01724</a>
+</div>
+<span class="text-slate-500">•</span>
+<span class="font-body-sm text-body-sm text-sky-200">Nepali Farm Dispatch Standby</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm relative z-10 w-full md:w-auto shrink-0">
+<a class="px-space-xl py-4 rounded-xl bg-secondary hover:bg-orange-600 text-white font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-sm shadow-xl shadow-orange-500/30 transition-all transform hover:scale-102" href="https://wa.me/917895401724?text=Hi%20Musafir!%20Claiming%20code%20MUSAFIR2025%20for%20my%20Rishikesh%20trip." target="_blank">
+<span class="material-symbols-outlined text-[22px]">bolt</span>
+<span>Redeem Code via WhatsApp</span>
+</a>
+<a class="px-space-xl py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-label-lg text-label-lg font-bold flex items-center justify-center gap-space-sm transition-colors text-center" href="tel:+917895401724">
+<span class="material-symbols-outlined text-[20px] text-sky-400">phone_in_talk</span>
+<span>Call Nepali Farm Desk Now</span>
+</a>
+</div>
+</div>
+</section>
+<!-- STICKY BOTTOM CONVERSION STRIP (Mobile & Tablet Instant Access) -->
+<div class="fixed bottom-0 left-0 w-full z-40 bg-white/95 backdrop-blur-xl border-t border-slate-200 p-space-sm md:hidden shadow-[0_-8px_20px_rgba(15,23,42,0.12)]">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex flex-col pl-space-xs">
+<span class="font-label-caps text-[10px] text-slate-500 uppercase leading-none font-bold">Rishikesh Rides &amp; Rafts</span>
+<span class="font-numeric-data text-headline-sm font-black text-primary leading-none mt-1">₹499<span class="text-xs font-normal text-slate-500">/day onw.</span></span>
+</div>
+<div class="flex items-center gap-2">
+<a class="w-11 h-11 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-primary" href="tel:+917895401724">
+<span class="material-symbols-outlined text-2xl">call</span>
+</a>
+<a class="px-space-md py-3 rounded-xl bg-secondary text-white font-label-lg text-label-lg font-bold flex items-center gap-1.5 shadow-lg shadow-orange-500/30" href="https://wa.me/917895401724?text=Hi%20Musafir%20Travel!%20Quick%20booking%20enquiry%20from%20mobile." target="_blank">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+<span>Book in 60s</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic Tab Switcher for Real-Time Expedition Engine
+  const expeditionData = {
+    bikes: {
+      variants: ['Royal Enfield Himalayan 411', 'Classic 350 Stealth', 'Honda Activa 6G', 'Hunter 350 Urban'],
+      basePrice: 990,
+      suffix: '/ day base'
+    },
+    rafting: {
+      variants: ['Shivpuri to NIM Beach (16KM)', 'Marine Drive to NIM Beach (24KM)', 'Brahmpuri Family Float (12KM)', 'Kaudiyala Extreme (36KM)'],
+      basePrice: 799,
+      suffix: '/ person'
+    },
+    bungee: {
+      variants: ['83m Mohan Chatti Bungee Jump', 'Flying Fox Giant Swing Combo', 'Reverse Bungee Ejection', 'Extreme Trio Pass'],
+      basePrice: 3550,
+      suffix: '/ jump'
+    },
+    bus: {
+      variants: ['Delhi to Nepali Farm AC Volvo', 'Chandigarh Sleeper Express', 'Dehradun Fast Shuttle', 'Jaipur Weekend Connector'],
+      basePrice: 650,
+      suffix: '/ seat'
+    },
+    camping: {
+      variants: ['Shivpuri Riverside Dome Camp', 'Luxury Swiss Tent + Rafting Combo', 'Mohan Chatti Stargaze Camp', 'Forest Bonfire Retreat'],
+      basePrice: 1450,
+      suffix: '/ night combo'
+    }
+  };
+
+  let activeType = 'bikes';
+  let travelerCount = 2;
+
+  const tabButtons = document.querySelectorAll('.expedition-tab');
+  const variantSelect = document.getElementById('variant-select');
+  const priceDisplay = document.getElementById('calc-price');
+  const countDisplay = document.getElementById('traveler-count');
+  const decBtn = document.getElementById('dec-count');
+  const incBtn = document.getElementById('inc-count');
+  const instantCTA = document.getElementById('book-instant-cta');
+
+  function updateVariants(type) {
+    if (!variantSelect || !expeditionData[type]) return;
+    variantSelect.innerHTML = '';
+    expeditionData[type].variants.forEach(v => {
+      const opt = document.createElement('option');
+      opt.value = v;
+      opt.textContent = v;
+      opt.className = 'bg-white text-slate-900';
+      variantSelect.appendChild(opt);
+    });
+    updatePrice();
+  }
+
+  function updatePrice() {
+    if (!priceDisplay || !expeditionData[activeType]) return;
+    const base = expeditionData[activeType].basePrice;
+    let total = base;
+    if (activeType === 'rafting' || activeType === 'bus' || activeType === 'camping' || activeType === 'bungee') {
+      total = base * travelerCount;
+    }
+    priceDisplay.textContent = '₹' + total.toLocaleString('en-IN');
+  }
+
+  tabButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      tabButtons.forEach(b => {
+        b.classList.remove('bg-primary', 'text-white', 'shadow-md');
+        b.classList.add('bg-slate-100', 'text-slate-600', 'hover:text-slate-900', 'hover:bg-slate-200');
+      });
+      btn.classList.add('bg-primary', 'text-white', 'shadow-md');
+      btn.classList.remove('bg-slate-100', 'text-slate-600', 'hover:text-slate-900', 'hover:bg-slate-200');
+      activeType = btn.getAttribute('data-type');
+      updateVariants(activeType);
+    });
+  });
+
+  if (decBtn && incBtn && countDisplay) {
+    decBtn.addEventListener('click', () => {
+      if (travelerCount > 1) {
+        travelerCount--;
+        countDisplay.textContent = travelerCount;
+        updatePrice();
+      }
+    });
+
+    incBtn.addEventListener('click', () => {
+      if (travelerCount < 15) {
+        travelerCount++;
+        countDisplay.textContent = travelerCount;
+        updatePrice();
+      }
+    });
+  }
+
+  if (instantCTA) {
+    instantCTA.addEventListener('click', () => {
+      const variant = variantSelect ? variantSelect.value : 'Adventure';
+      const date = document.getElementById('expedition-date')?.value || 'Upcoming';
+      const pickup = document.getElementById('pickup-select')?.value || 'Nepali Farm';
+      const text = encodeURIComponent(`Hi Musafir Travel! I'd like to check live availability for: ${variant} on ${date} for ${travelerCount} person(s). Pickup: ${pickup}. Please share quote.`);
+      window.open(`https://wa.me/917895401724?text=${text}`, '_blank');
+    });
+  }
+
+  // Interactive FAQ Accordion
+  const faqButtons = document.querySelectorAll('.faq-btn');
+  faqButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const answer = btn.nextElementSibling;
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const isExpanded = !answer.classList.contains('hidden');
+
+      // Close all answers
+      document.querySelectorAll('.faq-answer').forEach(a => a.classList.add('hidden'));
+      document.querySelectorAll('.faq-btn .material-symbols-outlined').forEach(i => i.style.transform = 'rotate(0deg)');
+
+      if (!isExpanded) {
+        answer.classList.remove('hidden');
+        if (icon) icon.style.transform = 'rotate(180deg)';
+      }
+    });
+  });
+</script></main><footer class="w-full bg-slate-900 text-slate-400 pt-space-2xl pb-space-xl border-t border-slate-800"><div class="w-full px-gutter md:px-gutter-desktop"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><img alt="Musafir Adventure Logo" class="h-8 w-auto object-contain brightness-110" src="https://lh3.googleusercontent.com/aida/ALJJyrAK1I2-qqHkeTcCL4WrKAhOfVKTTXgJtqIfnf4kLuqPGiskMRPR86P70EEMnVUZhjaKi1QDQwlL9CCF9v1C-js11hAWHq6fqdO4GHmVXToHWCte7jwVErlI4_-PInLpzVqjuA6SeF9Ik5ovPQgyyTB7Pns-CnexMHRe-GO6CWvdsKvuEz_dE7VLs37IczrfeJDpAsha4nsS49xO7GPhwpClNK0G2s_3S8HeaD1hfc6H"/><span class="font-headline-sm text-headline-sm text-white font-bold tracking-tight">MUSAFIR ADVENTURES</span></div><p class="font-body-md text-body-md text-slate-400 max-w-md">High-octane Garhwal Himalayan expeditions, certified white water rafting, and rapid bike dispatch from Nepali Farm Junction, Rishikesh. Safe, adrenaline-rich, verified.</p><div class="flex flex-wrap items-center gap-space-sm pt-space-xs"><div class="flex items-center gap-1 px-space-sm py-space-xs bg-slate-800 border border-slate-700 rounded font-label-caps text-label-caps text-sky-400 font-bold"><span class="material-symbols-outlined text-[14px]">verified</span> UTDB LICENSED</div><div class="flex items-center gap-1 px-space-sm py-space-xs bg-slate-800 border border-slate-700 rounded font-label-caps text-label-caps text-orange-400 font-bold"><span class="material-symbols-outlined text-[14px]">security</span> 100% GEAR SAFETY</div><div class="flex items-center gap-1 px-space-sm py-space-xs bg-slate-800 border border-slate-700 rounded font-label-caps text-label-caps text-sky-300 font-bold"><span class="material-symbols-outlined text-[14px]">currency_exchange</span> INSTANT REFUND GUARANTEE</div></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-white uppercase tracking-wider font-bold">Expeditions &amp; Rentals</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm"><li class="hover:text-sky-400 transition-colors cursor-pointer">Brahmpuri to NIM Beach (12KM)</li><li class="hover:text-sky-400 transition-colors cursor-pointer">Shivpuri High Waves Run (16KM)</li><li class="hover:text-sky-400 transition-colors cursor-pointer">Marine Drive Big Rapids (26KM)</li><li class="hover:text-sky-400 transition-colors cursor-pointer">Royal Enfield Himalayan 450 Rentals</li><li class="hover:text-sky-400 transition-colors cursor-pointer">Scooty &amp; Mountain Cruiser Dispatch</li><li class="hover:text-sky-400 transition-colors cursor-pointer">Mohanchatti Bungee Jumping</li></ul></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-white uppercase tracking-wider font-bold">Nepali Farm Base Camp</span><p class="font-body-sm text-body-sm text-slate-400">Plot 14, Haridwar-Rishikesh Bypass, Nepali Farm Junction, Rishikesh, Uttarakhand 249204</p><a class="inline-flex items-center gap-1 font-label-md text-label-md text-sky-400 hover:text-sky-300 transition-colors pt-space-xs" href="https://maps.google.com" target="_blank"><span class="material-symbols-outlined text-[16px]">near_me</span> Open GPS Direct Pin</a><div class="mt-space-sm p-space-sm bg-slate-800 rounded-lg border border-slate-700"><span class="font-label-caps text-label-caps text-white block font-bold">BASECAMP RAPID DISPATCH</span><span class="font-body-sm text-body-sm text-sky-400 font-semibold">Under 15 Mins to Vehicle Pickup</span></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-white uppercase tracking-wider font-bold">Traveller Support Hotline</span><a class="font-numeric-data text-numeric-data text-sky-400 hover:text-sky-300 transition-colors leading-none font-bold" href="tel:+917895401724">+91 78954 01724</a><span class="font-body-sm text-body-sm text-slate-400">Operational 06:00 AM – 11:30 PM Everyday</span><div class="flex flex-col gap-space-xs pt-space-sm"><a class="px-space-md py-space-sm rounded-lg bg-slate-800 border border-slate-700 text-white hover:bg-slate-700 transition-colors font-label-md text-label-md text-center flex items-center justify-center gap-1" data-path="live-availability" href="#"><span class="material-symbols-outlined text-[16px]">schedule</span> Check Slot Matrix</a><a class="px-space-md py-space-sm rounded-lg bg-slate-800/60 border border-slate-700 text-white hover:bg-slate-700 transition-colors font-label-md text-label-md text-center flex items-center justify-center gap-1" data-path="packages" href="#"><span class="material-symbols-outlined text-[16px]">chat_bubble</span> Open Live Enquiry Drawer</a></div></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-body-sm text-body-sm border-t border-slate-800"><div class="flex items-center gap-space-sm flex-wrap"><span class="text-slate-400">© 2025 Musafir Travel Rishikesh. All Rights Reserved.</span><span class="text-slate-600">•</span><span class="text-sky-400">Uttarakhand Tourism Authorized Expedition Operator</span></div><div class="flex items-center gap-space-md font-label-md text-label-md"><span class="hover:text-white cursor-pointer transition-colors">Safety Guidelines</span><span class="hover:text-white cursor-pointer transition-colors">Weather &amp; Water Protocol</span><span class="hover:text-white cursor-pointer transition-colors">Cancellation Terms</span><span class="hover:text-white cursor-pointer transition-colors">Privacy Policy</span></div></div></div></footer></body></html>
